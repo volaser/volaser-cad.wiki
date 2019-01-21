@@ -5,7 +5,7 @@ The volaser can be assembled from 3d printed parts, and some electronic circuit 
 
 Assembly should take roughly a week.
 
-1. [[Winch PCB Assembly|Winch-PCB-Assembly]]
+1. [[Winch PCB Assembly]]
 2. [[Winch Assembly]]
 3. [[Laser Head PCB Assembly]]
 4. [[Laser Head Assembly]]
