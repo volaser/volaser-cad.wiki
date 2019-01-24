@@ -28,6 +28,7 @@ Next the optional Mosfet can be soldered in. This should be similar to the volta
 
 Solder in the microcontroller and the motor driver. The silkscreen on the PCB should match the silkscreen on the evaluation boards, as pictured. It's best to solder one pin in each corner such that the boards are flat and level, and then go in afterwards and solder the remaining pins.
 
+![](https://github.com/volaser/volaser-cad/blob/master/images/winch_connectors.jpg)
 
 
 
