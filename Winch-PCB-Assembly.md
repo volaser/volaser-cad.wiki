@@ -1,5 +1,5 @@
 
-# Bill of Materials
+## Bill of Materials
 Assembling the Winch PCB will require the following parts:
 
 * [Winch PCB](https://github.com/volaser/volaser-cad/tree/master/winch-pcb)
@@ -17,6 +17,18 @@ Optional (but recommended)
 This is for connectorizing the PCB, and will certainly make your life easier.
 * [IPP80P03P4L-04 P Channel Mosfet, TO-220-3 package](https://www.digikey.com/products/en?keywords=IPP80P03P4L04AKSA1)
 This is for reverse voltage protection, in case the batteries are put in backwards, or something.
+
+## Soldering Instructions
+Solder the voltage regulator
+solder the capacitors
+make sure the polarity is correct
+The capacitor has a negative and a positive lead. The negative lead is typically shorter, and often there is a + and - sign somewhere on the capacitor denoting the polarity. These should match with the + and - silkscreen on the board. The negative side of each capacitor on the PCB is colored in white for extra clarity.
+
+Next the optional Mosfet can be soldered in. This should be similar to the voltage regulator - bend each of the three leads so that the package can lie flat against the PCB, and solder in. If you are going to skip the Mosfet, you must solder the middle hole and the rightmost hole (closest to the voltage regulator) together. This can be done with a piece of wire, or one of the leads from the capacitor that you clipped off. These should be the two holes with round pads. Ignore the hole with the square pad.
+
+Solder in the microcontroller and the motor driver. The silkscreen on the PCB should match the silkscreen on the evaluation boards, as pictured. It's best to solder one pin in each corner such that the boards are flat and level, and then go in afterwards and solder the remaining pins.
+
+
 
 
 
