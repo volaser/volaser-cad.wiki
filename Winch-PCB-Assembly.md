@@ -19,7 +19,7 @@ This is for connectorizing the PCB, and will certainly make your life easier.
 This is for reverse voltage protection, in case the batteries are put in backwards, or something.
 
 ## Soldering Instructions
-Solder the voltage regulator
+1. Solder the voltage regulator
 solder the capacitors
 make sure the polarity is correct
 The capacitor has a negative and a positive lead. The negative lead is typically shorter, and often there is a + and - sign somewhere on the capacitor denoting the polarity. These should match with the + and - silkscreen on the board. The negative side of each capacitor on the PCB is colored in white for extra clarity.
