@@ -33,6 +33,7 @@ Once the pin headers are in, solder the microcontroller to the pin headers in th
 6. Solder in the [in headers for the TB6612FNG motor driver, followed by the motor driver itself. The orientation of the motor driver should match the labels on the silkscreen.
 7. Connectorize the battery pack, the motor, and the switch. The orientation of the switch does not matter, but the orientation of the wires in the connector for the battery and the motor do matter. The square pin on the PCB for each connector corresponds to the positive voltage. On the battery pack, the positive voltage is usually the one with the red wire, but you can also check to make sure it leads to the + side of the batteries when you place them in. The orientation of the wires for the motor is only a little important, as getting these reversed will just reverse the direction of the motor.
 ![](https://github.com/volaser/volaser-cad/blob/master/images/winch_connectors.jpg)
+8. Finally, program the microcontroller with the firmware at https://github.com/volaser/volaser-firmware/tree/master/MotorController
 
 
 
