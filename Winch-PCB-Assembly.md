@@ -19,10 +19,11 @@ This is for connectorizing the PCB, and will certainly make your life easier.
 This is for reverse voltage protection, in case the batteries are put in backwards, or something.
 
 ## Soldering Instructions
-1. Solder the voltage regulator
-solder the capacitors
-make sure the polarity is correct
+1. Solder the voltage regulator. Place the three prongs through the PCB, and bend until the heatsink touches the PCB.
+![](https://github.com/volaser/volaser-cad/blob/master/images/winch_voltage_regulator.jpg)
+2. Solder the capacitors. Electrolytic capacitors are polar, which means they must be placed into the PCB with the correct orientation, otherwise they will explode. Make sure the polarity is correct. 
 The capacitor has a negative and a positive lead. The negative lead is typically shorter, and often there is a + and - sign somewhere on the capacitor denoting the polarity. These should match with the + and - silkscreen on the board. The negative side of each capacitor on the PCB is colored in white for extra clarity.
+![](https://github.com/volaser/volaser-cad/blob/master/images/winch_capacitors.jpg)
 
 Next the optional Mosfet can be soldered in. This should be similar to the voltage regulator - bend each of the three leads so that the package can lie flat against the PCB, and solder in. If you are going to skip the Mosfet, you must solder the middle hole and the rightmost hole (closest to the voltage regulator) together. This can be done with a piece of wire, or one of the leads from the capacitor that you clipped off. These should be the two holes with round pads. Ignore the hole with the square pad.
 
