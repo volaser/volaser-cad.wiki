@@ -6,8 +6,8 @@ Assembling the Winch PCB will require the following parts:
 * [SparkFun ESP32 Thing microcontroller](https://www.sparkfun.com/products/13907)
 * [SparkFun TB6612FNG motor driver breakout board](https://www.sparkfun.com/products/14451)
 * [LM1117 3.3V regulator TO-220-3 package](https://www.digikey.com/product-detail/en/texas-instruments/LM1117T-3.3-NOPB/LM1117T-3.3-NOPB-ND/363593)
-* 2x 10uF capacitors 5mm diameter, 2mm pitch
-* 1x 100uF capacitor 8mm diameter, 5mm pitch
+* 2x [10uF capacitors 5mm diameter, 2mm pitch](https://www.digikey.com/product-detail/en/panasonic-electronic-components/ECE-A1HKA100I/P19476CT-ND/679888)
+* 1x [100uF capacitor 8mm diameter, 5mm pitch](https://www.digikey.com/product-detail/en/panasonic-electronic-components/EEU-EB1H101SB/P19608CT-ND/6109506)
   * for the capacitors, any size will do, but these will fit nicely into the board.
 
 Optional (but recommended)
