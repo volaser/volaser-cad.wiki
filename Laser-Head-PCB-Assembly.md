@@ -4,8 +4,10 @@ Assembling the Winch PCB will require the following parts:
 * [Laser Head PCB](https://github.com/volaser/volaser-cad/tree/master/volaser-pcb)
 * [SparkFun ESP32 Thing microcontroller](https://www.sparkfun.com/products/13907)
 * [PololuA4988 Stepper Motor Driver](https://www.pololu.com/product/1182)
-* [LM1085 3.3V regulator TO-220-3 package](https://www.digikey.com/product-detail/en/texas-instruments/LM1085IT-3.3-NOPB/LM1085IT-3.3-NOPB-ND/363563)
-  * This is a replacement for the LM1117, which can't supply enough current. Don't get them confused!
+* [LM1117 3.3V regulator TO-220-3 package](https://www.digikey.com/product-detail/en/texas-instruments/LM1117T-3.3-NOPB/LM1117T-3.3-NOPB-ND/363593)
+* [LM1085 5V regulator TO-220-3 package](https://www.digikey.com/product-detail/en/texas-instruments/LM1085IT-5.0-NOPB/LM1085IT-5.0-NOPB-ND/363564)
+  * This is a replacement for the LM7805, which supplies less current.
+  * Note the voltage difference between the 3.3V regulator and the 5V regulator. Don't get them confused!
 * 2x [10uF capacitors 5mm diameter, 2mm pitch](https://www.digikey.com/product-detail/en/panasonic-electronic-components/ECE-A1HKA100I/P19476CT-ND/679888)
 * 1x [0.1uF capacitors 5mm diameter, 2mm pitch]()
 * 1x [0.33uF capacitors 5mm diameter, 2mm pitch]()
