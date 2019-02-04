@@ -23,7 +23,8 @@ Optional (but recommended)
   * these are the connectors for the slipring to plug into.
 * 1x 2.54mm pitch 4 position through hole connectors.
   * this is the connector for the stepper motor
-* 2x Hirose DF13 4 position connectors. Example: https://www.digikey.com/product-detail/en/hirose-electric-co-ltd/DF13-4P-1.25DSA/H2193-ND/241767
+* 2x Hirose DF13 4 position connectors. 
+  * Example: [digikey](https://www.digikey.com/product-detail/en/hirose-electric-co-ltd/DF13-4P-1.25DSA/H2193-ND/241767) or [distrelec](https://www.distrelec.ch/en/pin-header-straight-4p-hirose-df13-4p-25dsa-20/p/14352168?q=DF13&page=8&origPos=8&origPageSize=25&simi=98.61)
   * This is to make the connection to the tfmini lasers.
 This is for connectorizing the PCB, and will certainly make your life easier.
 * [IPP80P03P4L-04 P Channel Mosfet, TO-220-3 package](https://www.digikey.com/products/en?keywords=IPP80P03P4L04AKSA1)
