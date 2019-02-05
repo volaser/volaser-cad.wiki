@@ -1,5 +1,5 @@
 ## Bill of Materials
-Assembling the Winch PCB will require the following parts:
+Assembling the Laser Head will require the following parts:
 
 * [Assembled Laser Head PCB](https://github.com/volaser/volaser-cad/wiki/Laser-Head-PCB-Assembly)
 * [NEMA 17 Stepper Motor](https://www.pololu.com/product/2267)
