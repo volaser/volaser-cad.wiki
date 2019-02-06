@@ -8,4 +8,5 @@ Assembling the Winch will require the following parts:
 * Battery pack for 4xAA
 * 2x bubble levels
 
+The Winch we used has 4x holes with M2.5 taps, so it can be secured to the [winch motor mount](https://github.com/volaser/volaser-cad/blob/master/winch-parts/winch_motor_mount.stl) with 4 M2.5 8mm long screws.
 
